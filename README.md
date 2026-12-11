@@ -47,7 +47,7 @@
  <img align="right" width="350" src="/assets/programmer.gif" alt="Coding gif" />
   
 * 🌱 Passionate about Computer Vision / NLP / Generative AI / Edge AI / Deep Learning
-*  ▶️ Previous projects include: [Review of AI Adoption](https://github.com/sanchitkumar11/Review-of-AI-Adoption) & [Is Twitter Credible?](https://github.com/sanchitkumar11/Is-Twitter-Credible) 
+*  ▶️ Previous projects include: [Acquisuition Target Engine](https://github.com/sanchitkumar11/wb-ma-acquirer-engine) , [Review of AI Adoption](https://github.com/sanchitkumar11/Review-of-AI-Adoption) & [Is Twitter Credible?](https://github.com/sanchitkumar11/Is-Twitter-Credible) 
 *  ❤️ Love to read / watch / deliberate about future of AI systems
 *  📧 Reach me anytime: sanchitnkumar@gmail.com
 *  💬 Ask me about anything [here](https://github.com/sanchitkumar11/sanchitkumar11/issues)
